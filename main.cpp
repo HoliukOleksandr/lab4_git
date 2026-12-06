@@ -17,7 +17,7 @@ int main() {
             result = left + right;
             break;
         case '-':
-            result = right - left;
+            result = left - right;
             break;
         case '*':
             result = left * right;
